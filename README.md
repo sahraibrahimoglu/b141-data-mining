@@ -7,3 +7,8 @@ For data processing and analysis, I used Pandas and NumPy.
 For visualization, I used Matplotlib and Seaborn.
 For machine learning and preprocessing, I used Scikit-learn (StandardScaler, KMeans).
 As analytical methods, I used EDA (Exploratory Data Analysis), RFM Analysis (Recency, Frequency, Monetary), Logarithmic Transformation (log1p), and K-Means Clustering.
+
+## Dataset
+This project uses the **Online Retail** dataset from the UCI Machine Learning Repository:
+https://archive.ics.uci.edu/dataset/352/online-retail
+
